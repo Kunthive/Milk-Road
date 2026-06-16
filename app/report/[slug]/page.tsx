@@ -240,6 +240,17 @@ export default function ReportPage({ params }: { params: { slug: string } }) {
             </div>
             <div className="text-black font-medium">
               © {new Date().getFullYear()} All rights reserved
+              <div className="mt-1">
+                Built by{" "}
+                <a
+                  href="https://kunthive.in"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold hover:underline"
+                >
+                  Kunthive
+                </a>
+              </div>
             </div>
           </div>
         </div>

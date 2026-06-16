@@ -107,6 +107,17 @@ export default function Home() {
             </div>
             <div className="text-black font-medium text-sm md:text-base text-center">
               © {new Date().getFullYear()} All rights reserved
+              <div className="mt-1">
+                Built by{" "}
+                <a
+                  href="https://kunthive.in"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold hover:underline"
+                >
+                  Kunthive
+                </a>
+              </div>
             </div>
           </div>
         </div>
